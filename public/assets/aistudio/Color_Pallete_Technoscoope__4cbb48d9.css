@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   TAILWIND CSS v4 ECOSYSTEM THEME PALETTE
+   Tokens for Technoscope, Bharat, and Hybrid presets
+   ========================================================================== */
+
+@theme {
+  /* ------------------------------------------------------------------------
+     1. TECHNOSCOPE PALETTE (Cyber Neon & Deep Navy)
+     ------------------------------------------------------------------------ */
+  --color-technoscope-cyan: #00d2ff;
+  --color-technoscope-cyan-hover: #0099c7;
+  --color-technoscope-cyan-deep: #007a9e;
+  --color-technoscope-cyan-subtle: rgba(0, 210, 255, 0.12);
+
+  --color-technoscope-orange: #ff6a00;
+  --color-technoscope-orange-light: #ffa347;
+  --color-technoscope-orange-hover: #e55f00;
+  --color-technoscope-orange-subtle: rgba(255, 106, 0, 0.12);
+
+  --color-technoscope-navy-canvas: #071526;
+  --color-technoscope-navy-surface: #0e233d;
+  --color-technoscope-navy-elevated: #153257;
+  --color-technoscope-navy-border: #1d426d;
+
+  /* ------------------------------------------------------------------------
+     2. BHARAT PALETTE (Sovereign Saffron, Chakra Navy & Tiranga Green)
+     ------------------------------------------------------------------------ */
+  --color-bharat-saffron: #ff7722;
+  --color-bharat-saffron-deep: #e65100;
+  --color-bharat-saffron-light: #ffa059;
+  --color-bharat-saffron-subtle: rgba(255, 119, 34, 0.12);
+
+  --color-bharat-navy: #0c3875;
+  --color-bharat-navy-deep: #061325;
+  --color-bharat-navy-surface: #0f2347;
+  --color-bharat-navy-elevated: #183363;
+  --color-bharat-navy-border: #234780;
+
+  --color-bharat-green: #138808;
+  --color-bharat-green-light: #22a915;
+  --color-bharat-green-subtle: rgba(19, 136, 8, 0.12);
+
+  --color-bharat-cyan: #0088cc;
+  --color-bharat-cyan-hover: #0070a8;
+
+  /* ------------------------------------------------------------------------
+     3. HYBRID PALETTE (Telemetry Mesh & Unified Fusion)
+     ------------------------------------------------------------------------ */
+  --color-hybrid-cyan: #00d2ff;
+  --color-hybrid-saffron: #ff7722;
+  --color-hybrid-green: #138808;
+  --color-hybrid-canvas: #06101e;
+  --color-hybrid-surface: #0a1c33;
+  --color-hybrid-elevated: #122a4c;
+  --color-hybrid-border: #1a3c69;
+
+  /* ------------------------------------------------------------------------
+     4. DYNAMIC SEMANTIC TOKENS (Referenced across ecosystem UI components)
+     ------------------------------------------------------------------------ */
+  --color-bg-canvas: var(--sys-bg-canvas);
+  --color-bg-surface: var(--sys-bg-surface);
+  --color-bg-elevated: var(--sys-bg-elevated);
+  --color-border-subtle: var(--sys-border-subtle);
+
+  --color-text-primary: var(--sys-text-primary);
+  --color-text-secondary: var(--sys-text-secondary);
+
+  --color-action-primary: var(--sys-action-primary);
+  --color-action-primary-hover: var(--sys-action-primary-hover);
+  --color-action-secondary: var(--sys-action-secondary);
+  --color-action-accent: var(--sys-action-accent);
+}
+
+/* ==========================================================================
+   DYNAMIC CSS VARIABLE MAPPINGS (THEME ENGINE)
+   Usage: Set data-theme="technoscope|bharat|hybrid" on <html> or <body>
+   ========================================================================== */
+
+/* --- Default / Dark: Technoscope --- */
+:root,
+[data-theme="technoscope"] {
+  --sys-bg-canvas: #071526;
+  --sys-bg-surface: #0e233d;
+  --sys-bg-elevated: #153257;
+  --sys-border-subtle: #1d426d;
+  --sys-text-primary: #f0f9ff;
+  --sys-text-secondary: #8ba5c2;
+  --sys-action-primary: #00d2ff;
+  --sys-action-primary-hover: #0099c7;
+  --sys-action-secondary: #ff6a00;
+  --sys-action-accent: #ffa347;
+}
+
+/* ---
